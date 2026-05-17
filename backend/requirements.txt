@@ -1,0 +1,22 @@
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# Database
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+geoalchemy2==0.17.1
+
+# Pydantic
+pydantic==2.10.4
+pydantic-settings==2.7.1
+
+# HTTP client (for data ingestion & scraping)
+httpx==0.28.1
+
+# Geospatial utilities
+shapely==2.0.6
+geojson==3.2.0
+
+# Data processing
+orjson==3.10.14
